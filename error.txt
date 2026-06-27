@@ -1,0 +1,43 @@
+[{
+	"resource": "/D:/appcrt/swargam_launcher/lib/screens/home_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "undefined_identifier",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/undefined_identifier",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 8,
+	"message": "Undefined name 'activeProfile'.\nTry correcting the name to one that is defined, or defining the name.",
+	"source": "dart",
+	"startLineNumber": 604,
+	"startColumn": 13,
+	"endLineNumber": 604,
+	"endColumn": 26,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+},{
+	"resource": "/D:/appcrt/swargam_launcher/lib/screens/home_screen.dart",
+	"owner": "_generated_diagnostic_collection_name_#1",
+	"code": {
+		"value": "undefined_identifier",
+		"target": {
+			"$mid": 1,
+			"path": "/diagnostics/undefined_identifier",
+			"scheme": "https",
+			"authority": "dart.dev"
+		}
+	},
+	"severity": 8,
+	"message": "Undefined name 'activeProfile'.\nTry correcting the name to one that is defined, or defining the name.",
+	"source": "dart",
+	"startLineNumber": 604,
+	"startColumn": 68,
+	"endLineNumber": 604,
+	"endColumn": 81,
+	"modelVersionId": 2,
+	"origin": "extHost1"
+}]
